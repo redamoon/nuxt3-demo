@@ -1,10 +1,10 @@
-# Nuxt 3 Minimal Starter
+# Nuxt 4 Minimal Starter
 
-We recommend to look at the [documentation](http://v3.nuxtjs.org).
+We recommend looking at the [documentation](https://nuxt.com/docs/getting-started/introduction).
 
 ## Setup
 
-Make sure to install the dependencies
+Make sure to install the dependencies:
 
 ```bash
 yarn install
@@ -26,4 +26,10 @@ Build the application for production:
 yarn build
 ```
 
-Checkout the [deployment documentation](https://v3.nuxtjs.org/docs/deployment).
+Locally preview the production build:
+
+```bash
+yarn preview
+```
+
+See the [deployment documentation](https://nuxt.com/docs/getting-started/deployment).
