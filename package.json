@@ -1,11 +1,26 @@
 {
+  "name": "nuxt3-demo",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "nuxt dev",
     "build": "nuxt build",
-    "start": "node .output/server"
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "start": "node .output/server/index.mjs",
+    "postinstall": "nuxt prepare"
   },
-  "devDependencies": {
-    "nuxt3": "latest"
+  "dependencies": {
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "resolutions": {
+    "@mapbox/node-pre-gyp": "https://github.com/mapbox/node-pre-gyp.git#75b1a736847ca65c7d59d6ae16543a835eb20227",
+    "tar": "^8.1.12",
+    "minimatch": "^11.0.22"
+  },
+  "engines": {
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   }
 }
