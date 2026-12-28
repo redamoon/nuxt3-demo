@@ -18,7 +18,8 @@
   "resolutions": {
     "@mapbox/node-pre-gyp": "https://github.com/mapbox/node-pre-gyp.git#75b1a736847ca65c7d59d6ae16543a835eb20227",
     "tar": "^8.1.12",
-    "minimatch": "^11.0.22"
+    "minimatch": "^11.0.22",
+    "node-forge": "1.5.0"
   },
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
